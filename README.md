@@ -42,6 +42,7 @@ Outside academics and work, I enjoy:
 ### 📄 Project List
 
 Visit this link to see all my projects list. ➡️ [My Projects]
+- AI Safety Harness [Research Project] - https://github.com/alanphilip/ai_safety_harness
 - AI Course Assistant - https://github.com/alanphilip/github_projects_portfolio/tree/18a8abdfb5c31328f016cffb56998f8924500cbc/AI-Course-Assistant
 - Red-Teaming-and-Vulnerability-Assessment-in-LLM-Evaluation-Pipelines - https://github.com/alanphilip/github_projects_portfolio/tree/18a8abdfb5c31328f016cffb56998f8924500cbc/Red-Teaming-and-Vulnerability-Assessment-in-LLM-Evaluation-Pipelines
 - Online Clothing Store - https://github.com/alanphilip/github_projects_portfolio/tree/18a8abdfb5c31328f016cffb56998f8924500cbc/Clothing_Store_API
